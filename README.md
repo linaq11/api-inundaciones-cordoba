@@ -4,6 +4,8 @@ API REST y visor web sobre la creciente del río Sinú de febrero de 2026, const
 
 El visor muestra la mancha de inundación en tres fechas, el área inundada por municipio y la descarga del embalse de Urrá. Un clic en el mapa consulta si ese punto estuvo inundado en cada fecha.
 
+![Visor de la inundación en Córdoba, monitoreo del 8 de febrero de 2026](visor.png)
+
 | Producto Copernicus EMS | Fecha | Área inundada |
 |---|---|---|
 | Delimitación (PRODUCT_v2) | 2 de febrero de 2026 | 26.075,7 ha |
